@@ -2,6 +2,7 @@
 .env
 *.token
 .data/
+.data/indices/
 
 # Python
 __pycache__/
@@ -22,3 +23,10 @@ build/
 # OS
 .DS_Store
 Thumbs.db
+
+# Logs
+logs/
+fyersDataSocket.log
+fyersOrderSocket.log
+fyersApi.log
+fyersRequests.log
